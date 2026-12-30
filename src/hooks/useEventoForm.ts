@@ -11,7 +11,7 @@ import { useAuth } from "@/contexts/AuthContext";
 export const eventoSchema = z.object({
   nome: z.string().min(3, "Nome do evento deve ter pelo menos 3 caracteres"),
   data_evento: z.date({
-    required_error: "Por favor, selecione uma data para o evento",
+    error: "Por favor, selecione uma data para o evento",
   }),
   local: z.string().min(3, "Local do evento deve ter pelo menos 3 caracteres"),
 });

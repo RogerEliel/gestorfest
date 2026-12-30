@@ -4,8 +4,15 @@
   "version": "0.0.0",
   "overrides": {
     "lovable-tagger": {
-      "vite": "^6.3.4"
-    }
+      "vite": "6.4.6"
+    },
+    "next": {
+      "postcss": "8.5.23"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    },
+    "sucrase": "3.35.1"
   },
   "type": "module",
   "scripts": {
@@ -16,7 +23,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.0.1",
+    "@hookform/resolvers": "5.9.2",
     "@radix-ui/react-accordion": "^1.2.10",
     "@radix-ui/react-alert-dialog": "^1.1.13",
     "@radix-ui/react-aspect-ratio": "^1.1.6",
@@ -59,14 +66,14 @@
     "embla-carousel-react": "^8.6.0",
     "express": "^5.1.0",
     "input-otp": "^1.4.2",
-    "jsdom": "^26.1.0",
+    "jsdom": "31.3.0",
     "lucide-react": "^0.507.0",
     "marked": "^15.0.11",
-    "next": "^15.3.2",
+    "next": "15.5.31",
     "next-themes": "^0.4.6",
     "react": "^18.3.1",
     "react-day-picker": "^9.6.7",
-    "react-dom": "^19.1.0",
+    "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
     "react-hook-form": "^7.56.2",
     "react-resizable-panels": "^3.0.1",
@@ -77,9 +84,9 @@
     "tailwind-merge": "^3.2.0",
     "tailwindcss-animate": "^1.0.7",
     "vaul": "^1.1.2",
-    "vitest": "^3.1.3",
-    "xlsx": "^0.18.5",
-    "zod": "^3.24.4"
+    "vitest": "4.1.12",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.26.0",
@@ -88,7 +95,7 @@
     "@types/jest": "^29.5.14",
     "@types/next": "^9.0.0",
     "@types/node": "^22.15.14",
-    "@types/react": "^19.1.3",
+    "@types/react": "^18.3.1",
     "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^4.4.1",
     "@vitejs/plugin-react-swc": "^3.9.0",
@@ -101,7 +108,7 @@
     "postcss": "^8.5.3",
     "tailwindcss": "^4.1.5",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.32.0",
-    "vite": "^6.3.5"
+    "typescript-eslint": "8.79.0",
+    "vite": "6.4.6"
   }
 }
